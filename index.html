@@ -42,7 +42,24 @@ footer{background:#191a30;color:#fff;padding:5rem 0 2.5rem}footer .ghost{color:#
 @media(max-width:760px){.hero,.two{grid-template-columns:1fr}.frame{max-width:21rem}section{padding-block:3.5rem}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .frame{background:#14152a}.weave{opacity:.45}.frame canvas{position:absolute;inset:0;width:100%;height:100%;z-index:2;touch-action:pan-y;cursor:crosshair}
-</style></head><body>
+</style><style>
+:root:root:root{--bg:#fff;--fg:#14123a;--mut:#47456b;--red:#e6006b;--vio:#5b2eff;--line:#14123a1f;color-scheme:light}
+body{font-size:1.15rem}
+.w{max-width:min(96rem,100%);padding-inline:clamp(1.25rem,5vw,5rem)}
+.hero{grid-template-columns:1.2fr .8fr;min-height:calc(100vh - 5rem);gap:4rem}
+h1{font-size:clamp(3.6rem,11vw,10rem);color:#5b2eff}h1 span+span{color:#e6006b}
+.lead{font-size:1.3rem;max-width:40rem}.body{max-width:60rem}
+.btn{background:#e6006b;border-color:#e6006b}.btn.ghost{background:none;border-color:#14123a;color:#14123a}
+.tabs button[aria-pressed=false]{background:#fff;color:#14123a;border-color:#14123a33}
+.frame{max-width:34rem;background:linear-gradient(160deg,#ffd23f,#ff7ab8 55%,#6cc8ff)}
+.weave{opacity:.35;background:repeating-linear-gradient(90deg,#fff 0 3rem,transparent 3rem 6rem),repeating-linear-gradient(0deg,#fff 0 3rem,transparent 3rem 6rem)}
+.band{background:repeating-linear-gradient(90deg,#ff2e7e 0 60px,#ffd23f 60px 100px,#2fc6ff 100px 140px,#7b4dff 140px 160px);animation-name:slide2}@keyframes slide2{to{background-position:320px 0}}
+section.w{padding-block:5rem}
+#work{max-width:none}#skills{max-width:none;background:#fff4c2}.two{padding-block:5rem}
+footer{background:#5b2eff}footer .ghost.btn{color:#fff;border-color:#fff}
+@media(max-width:760px){.hero{grid-template-columns:1fr;min-height:0;gap:2rem}.frame{max-width:24rem}}
+</style>
+</head><body>
 <nav><div class="w" style="width:100%"><a href="#top">Karnesh</a><div><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
 <header class="w hero" id="top"><div><h1><span><b>Karnesh</b></span><span><b>Kumar S</b></span></h1>
 <p class="lead">Second-year computer science student at Rajalakshmi Institute of Technology, Chennai. I build web and desktop apps, and I’m available for projects.</p>
